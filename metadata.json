@@ -1,0 +1,6 @@
+{
+  "name": "Pawan AI",
+  "description": "Enterprise-grade multi-agent AI assistant powered by Pawan AI. Features multi-agent routing, advanced coding assistant, SQL studio, data analytics, file processing, search, voice chat, and an admin dashboard.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
